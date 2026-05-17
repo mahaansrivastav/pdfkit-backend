@@ -10,7 +10,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",        # local dev
         "https://*.netlify.app",        # netlify preview
-        "https://pdfkit.netlify.app",   # replace with your actual netlify URL
+        "https://pdfkit-app.netlify.app",   # replace with your actual netlify URL
     ],
     allow_methods=["*"],
     allow_headers=["*"],
